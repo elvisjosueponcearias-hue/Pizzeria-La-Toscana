@@ -1,7 +1,7 @@
 # Pizzeria-La-Toscana
 Elvisjosue Lee Ponce Arias (2026-0367).
 
-Aplicación de escritorio en C# (Windows Forms) para gestionar y calcular pedidos de la Pizzería La Toscana. Permite registrar al cliente, elegir tamaño, extras y modalidad de entrega, calculando automáticamente el subtotal, descuentos, recargos y total a pagar.<img width="1255" height="743" alt="Captura de pantalla 2026-12-03 220441" src="https://github.com/user-attachments/assets/b7bca639-5249-4204-8137-54f2875833d1" />
+Este programa de escritorio desarrollada en C# con Windows Forms para la gestión y cálculo automatizado de pedidos de la Pizzería La Toscana. El sistema permite registrar los datos del cliente, seleccionar el tamaño de la pizza, agregar ingredientes extra y definir la modalidad de entrega, calculando de forma precisa el subtotal, descuentos, recargos y el monto total a pagar. ponme esto un poco mas corto.<img width="1255" height="743" alt="Captura de pantalla 2026-12-03 220441" src="https://github.com/user-attachments/assets/b7bca639-5249-4204-8137-54f2875833d1" />
 
 
 Datos de Entrada, Proceso y Salida:
